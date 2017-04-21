@@ -9,6 +9,9 @@ If you have examples to contribute that take advantage of the features described
 ## DOM Elements
 * [[Video controls|Video-Controls]]
 
+## Special Text
+* [[User ID|User-ID]]
+
 ## Javascript on the page
 * [[What's available?|Available-Javascript]]
 * Notes for running the same JS on multiple pages
