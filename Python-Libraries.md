@@ -4,4 +4,4 @@ Take your library folder, zip it up (regular zip, not tar.gzip), and name it `py
 
 At the top of your grading script, `import python_lib` and proceed normally from there.
 
-You can see an example of this at [hx-py](https://github.com/Colin-Fredericks/hx-py).
+You can see an example of this at [hx-py](https://github.com/Colin-Fredericks/hx-py), where we've got some code that supports our custom javascript problems.
