@@ -6,12 +6,12 @@ Remember that this is NOT for documenting edX. EdX already has good documentatio
 
 If you have examples to contribute that take advantage of the features described here, especially if they take more than a line or two of code to implement, we encourage you to upload them to the repo.
 
-DOM Elements
+## DOM Elements
 * Video controls
 
-Javascript on the page
+## Javascript on the page
 * What's available?
 
-Python for Assessments
+## Python for Assessments
 * The Hint Function
 * Python Libraries
