@@ -17,5 +17,6 @@ If you have examples to contribute that take advantage of the features described
 * Notes for running the same JS on multiple pages
 
 ## Python for Assessments
+* [[What's available?|Available-Python]]
 * [[The Hint Function|Hint-Function]]
 * [[Python Libraries|Python-Libraries]]
