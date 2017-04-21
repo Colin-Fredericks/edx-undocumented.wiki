@@ -11,6 +11,7 @@ If you have examples to contribute that take advantage of the features described
 
 ## Javascript on the page
 * [[What's available?|Available-Javascript]]
+* Notes for running the same JS on multiple pages
 
 ## Python for Assessments
 * [[The Hint Function|Hint-Function]]
