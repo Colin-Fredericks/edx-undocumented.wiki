@@ -2,3 +2,6 @@
 
 This site describes and discusses undocumented features in edX, helping people get the most out of the system and helping edX know what features (and bugs!) are being used by the community.
 
+Remember that this is NOT for documenting edX. EdX already has good documentation, and you should definitely check out the [official edX docs](http://docs.edx.org/).
+
+If you have examples to contribute that take advantage of the features described here, especially if they take more than a line or two of code to implement, we encourage you to upload them to the repo.
