@@ -13,5 +13,5 @@ If you have examples to contribute that take advantage of the features described
 * [[What's available?|Available-Javascript]]
 
 ## Python for Assessments
-* The Hint Function
-* Python Libraries
+* [[The Hint Function|Hint-Function]]
+* [[Python Libraries|Python-Libraries]]
