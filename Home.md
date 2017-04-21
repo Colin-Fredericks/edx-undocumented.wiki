@@ -6,7 +6,7 @@ Remember that this is NOT for documenting edX. EdX already has good documentatio
 
 If you have examples to contribute that take advantage of the features described here, especially if they take more than a line or two of code to implement, we encourage you to [upload them to the repo](https://github.com/Colin-Fredericks/edx-undocumented).
 
-## Too Hot For Studio
+## You Can't Do That In Studio
 * Conditional Tags
 * Hiding and Showing Content
 
