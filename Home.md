@@ -10,7 +10,7 @@ If you have examples to contribute that take advantage of the features described
 * [[Video controls|Video-Controls]]
 
 ## Javascript on the page
-* What's available?
+* [[What's available?|Available-Javascript]]
 
 ## Python for Assessments
 * The Hint Function
