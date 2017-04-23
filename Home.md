@@ -1,6 +1,6 @@
 # Welcome to EdX's Undocumented Features!
 
-This site describes and discusses undocumented features in edX, helping people get the most out of the system and helping edX know what features (and bugs!) are being used by the community.
+This site describes and discusses undocumented features in edX, helping people get the most out of the system and helping edX know what features (and bugs!) are being used by the community. If you're using any parts of edX that you can't learn about in the official documentation, we want to hear about them and post them here!
 
 Remember that this is NOT for documenting edX. EdX already has good documentation, and you should definitely check out the [official edX docs](http://docs.edx.org/) and the new [edX Developer Docs](https://openedx.atlassian.net/wiki/display/OpenDev/Open+edX+Development).
 
