@@ -8,7 +8,7 @@ If you have examples to contribute that take advantage of the features described
 
 ## You Can't Do That In Studio
 * Conditional Tags
-* Hiding and Showing Content
+* [[Hiding and Showing Content|Hide-and-Show]]
 
 ## DOM Elements
 * [[Video controls|Video-Controls]]
