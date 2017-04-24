@@ -44,6 +44,8 @@ Referred to as "Content Experiments" in most documentation.
 
 ## Subsection Prerequisites
 
+This is for material that *has* a prerequisite, not one that *is* a prereq. Material that *is* a prereq is just normal course material.
+
 * Method: **Studio**
 * Appears in Progress page? **Yes**
 * XBlock URL is aware? **No**
