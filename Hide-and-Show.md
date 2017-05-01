@@ -4,7 +4,7 @@ There are several different ways to keep students from seeing valuable education
 * Some of them still leave traces in the Progress page if the hidden material contains assignments, some do not.
 * Some of them are checked before XBlock URLs can deliver the content, some are not.
 
-Here we go:
+Here we go. Blue headers are links to the official docs.
 
 ## Hide-from-TOC
 
