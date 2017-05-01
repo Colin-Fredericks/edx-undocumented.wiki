@@ -14,7 +14,7 @@ To have a section that student can access if you link them to it, but which does
 * Appears in Progress page? **Yes**
 * XBlock URL is aware? **No** - all students can view it, assuming none of the blocking conditions below are in force.
 
-## Future Release Dates
+## [Future Release Dates](https://edx.readthedocs.io/projects/edx-partner-course-staff/en/latest/developing_course/controlling_content_visibility.html#release-dates)
 
 Setting the release date for material in the future.
 
@@ -22,13 +22,13 @@ Setting the release date for material in the future.
 * Appears in Progress page? **No**
 * XBlock URL is aware? **Yes** - no students can view it, except perhaps beta testers.
 
-## Conditional blocks
+## [Conditional blocks](https://edx.readthedocs.io/projects/edx-partner-course-staff/en/latest/exercises_tools/conditional_module.html)
 
 * Method: **XML**
 * Appears in Progress page? **No**
 * XBlock URL is aware? **No** - all students can view it.
 
-## A/B testing
+## [A/B testing](https://edx.readthedocs.io/projects/edx-partner-course-staff/en/latest/course_features/content_experiments/index.html)
 
 Referred to as "Content Experiments" in most documentation.
 
@@ -36,13 +36,19 @@ Referred to as "Content Experiments" in most documentation.
 * Appears in Progress page? **No**
 * XBlock URL is aware? **No** - all students can view it.
 
-## Cohorted Content
+## [Cohorted Content](https://edx.readthedocs.io/projects/edx-partner-course-staff/en/latest/course_features/cohorts/index.html)
 
 * Method: **Studio**
 * Appears in Progress page? **No**
 * XBlock URL is aware? **Yes** - only students in the right cohort will be allowed to view this content via XBlock URL. Note that before the `ficus` release, *no* students were able to see cohorted content via XBlock URL, regardless of their cohort.
 
-## Subsection Prerequisites
+## [Content Libraries](https://edx.readthedocs.io/projects/edx-partner-course-staff/en/latest/course_components/libraries.html)
+
+* Method: **Studio**
+* Appears in Progress page? **Depends**
+* XBlock URL is aware? **No** - all students can view it, and you can draw *any* component from the library, not just the ones that are shown to the student.
+
+## [Subsection Prerequisites](https://edx.readthedocs.io/projects/edx-partner-course-staff/en/latest/developing_course/controlling_content_visibility.html#configuring-prerequisite-course-subsections)
 
 This is for material that *has* a prerequisite, not one that *is* a prereq. Material that *is* a prereq is just normal course material.
 
@@ -50,7 +56,7 @@ This is for material that *has* a prerequisite, not one that *is* a prereq. Mate
 * Appears in Progress page? **Yes**
 * XBlock URL is aware? **No**
 
-## Staff-Only
+## [Staff-Only](https://edx.readthedocs.io/projects/edx-partner-course-staff/en/latest/developing_course/course_sections.html#hide-a-section-from-students)
 
 Marking the material as staff-only.
 
