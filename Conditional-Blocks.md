@@ -41,4 +41,8 @@ The "sources" attribute is the location of the question or poll you care about. 
 
 Once you've put your tag and files in place, tar, gzip, and reupload.
 
-You should be able to turn the conditional material on and off using whatever problem you fed into the "source" attribute.
+You should now be able to turn the conditional material on and off using whatever problem you fed into the "source" attribute.
+
+You *will* see your conditional component in Studio! There's some support for editing them there, but not for creating them ([yet](https://openedx.atlassian.net/browse/TNL-5779)). 
+
+Note that having multiple conditions for one item - say, you need to answer more than one thing correctly in order to get a funny video as a reward - requires you to nest the tags. This can very quickly get ugly. You also can't contain anything but components within the conditional tag, so you can't block off entire sections of the course. I'd love to be proven wrong on this.
