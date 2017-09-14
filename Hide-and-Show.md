@@ -6,16 +6,6 @@ There are several different ways to keep students from seeing valuable education
 
 Here we go. Blue headers are links to the official docs.
 
-## Hide-from-TOC
-
-With the updates to the edX course outline in Ginkgo, this method no longer works. Items that should be hidden from the Table of Contents on the outline page now appear normally.
-
-If you are running edX release Ficus or earlier, you can create a section that student can access if you link them to it, but which does not appear in the side navigation. Open the appropriate chapter/chapter-name.xml file and add `hide_from_toc="true"` to the chapter tag. This should also work for subsections.
-
-* Method: **XML**
-* Appears in Progress page? **Yes**
-* XBlock URL is aware? **No** - all students can view it, assuming none of the blocking conditions below are in force.
-
 ## [Future Release Dates](https://edx.readthedocs.io/projects/edx-partner-course-staff/en/latest/developing_course/controlling_content_visibility.html#release-dates)
 
 Setting the release date for material in the future.
@@ -73,3 +63,14 @@ You know, write some little piece of code to hide or remove it once it shows up 
 * Method: **Studio**
 * Appears in Progress page? **Yes**
 * XBlock URL is aware? **No**
+
+## Hide-from-TOC
+
+With the updates to the edX course outline in Ginkgo, this method no longer works. Items that should be hidden from the Table of Contents on the outline page now appear normally.
+
+If you are running edX release Ficus or earlier, you can create a section that student can access if you link them to it, but which does not appear in the side navigation. Open the appropriate chapter/chapter-name.xml file and add `hide_from_toc="true"` to the chapter tag. This should also work for subsections.
+
+* Method: **XML**
+* Appears in Progress page? **Yes**
+* XBlock URL is aware? **No** - all students can view it, assuming none of the blocking conditions below are in force.
+
