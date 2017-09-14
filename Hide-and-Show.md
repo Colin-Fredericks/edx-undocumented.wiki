@@ -8,7 +8,9 @@ Here we go. Blue headers are links to the official docs.
 
 ## Hide-from-TOC
 
-To have a section that student can access if you link them to it, but which does not appear in the navigation, open the appropriate chapter/chapter-name.xml file and add `hide_from_toc="true"` to the chapter tag. This should also work for subsections.
+With the updates to the edX course outline in Ginkgo, this method no longer works. Items that should be hidden from the Table of Contents on the outline page now appear normally.
+
+If you are running edX release Ficus or earlier, you can create a section that student can access if you link them to it, but which does not appear in the side navigation. Open the appropriate chapter/chapter-name.xml file and add `hide_from_toc="true"` to the chapter tag. This should also work for subsections.
 
 * Method: **XML**
 * Appears in Progress page? **Yes**
