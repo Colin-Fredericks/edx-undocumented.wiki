@@ -14,7 +14,7 @@ Setting the release date for material in the future.
 * Appears in Progress page? **No**
 * XBlock URL is aware? **Yes** - no students can view it, except perhaps beta testers.
 
-## [Conditional blocks](https://edx.readthedocs.io/projects/edx-partner-course-staff/en/latest/exercises_tools/conditional_module.html)
+## [Conditional blocks](Conditional-Blocks)
 
 * Method: **XML**
 * Appears in Progress page? **No**
