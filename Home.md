@@ -10,6 +10,9 @@ If you have examples to contribute that take advantage of the features described
 * [[Conditional Tags|Conditional-Blocks]]
 * [[Hiding and Showing Content|Hide-and-Show]]
 
+## Special Problem Types
+* [[Matrices via Symbolicinput|Symbolic-Input]]
+
 ## DOM Elements
 * [[Video controls|Video-Controls]]
 
