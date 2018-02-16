@@ -11,7 +11,7 @@ If you have examples to contribute that take advantage of the features described
 * [[Hiding and Showing Content|Hide-and-Show]]
 
 ## Special Problem Types
-* [[Matrices via SymbolicInput|Symbolic-Input]]
+* [[Matrices via SymbolicInput|Symbolic-Input-Problems]]
 
 ## DOM Elements
 * [[Video controls|Video-Controls]]
