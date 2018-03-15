@@ -11,7 +11,7 @@ If you have examples to contribute that take advantage of the features described
 * [[Hiding and Showing Content|Hide-and-Show]]
 
 ## Maybe Not the Best Ideas
-* [[Switching from Self-Paced to Instructor-Paced and vice versa]]
+* [[Switching from Self-Paced to Instructor-Paced and vice versa|Pacing-Change]]
 
 ## Special Problem Types
 * [[Matrices via SymbolicInput|Symbolic-Input-Problems]]
