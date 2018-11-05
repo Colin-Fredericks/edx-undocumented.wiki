@@ -14,6 +14,14 @@ Setting the release date for material in the future.
 * Appears in Progress page? **No**
 * XBlock URL is aware? **Yes** - no students can view it, except perhaps beta testers.
 
+## [Feature-Based Enrollment Visibility](Enrollment-Visibility)
+
+Like cohorted visibility, but specifically for people who have/haven't paid for Verified. Setting this will clear cohorted visibility.
+
+* Method: **Studio**
+* Appears in Progress page? **No**
+* XBlock URL is aware? **Uncertain** As of this update, we're still in testing.
+
 ## [Conditional blocks](Conditional-Blocks)
 
 * Method: **XML**
