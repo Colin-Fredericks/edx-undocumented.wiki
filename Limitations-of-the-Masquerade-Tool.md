@@ -1,0 +1,10 @@
+The dropdown at the top of the page that you see as a staff user is called the ***Masquerade Tool***. It lets you switch between Audit and Verified, between various Cohorts, and so forth. Those are all called ***user partitions***.
+
+The Masquerade Tool works properly in the following use cases:
+* When you are viewing things as Staff, you'll see everything.
+* When you are viewing things as a particular user, you'll see things as that user should see them.
+* When you have **only divided your course via one type of partition**, you can use the tool to switch between different partitions within that type. For instance, if your course has feature-based enrollment (and not cohorts or A/B testing or etc.), then you can switch into Full-Access Users or Limited-Access Users and have confidence that you are seeing the right thing.
+
+The Masquerade Tool becomes unreliable when you have *more than one type of partition.*
+
+Part of this is because it is not known what the default is for one partition type when you're adjusting another. For instance, if your course has cohorts, A/B testing, and feature-based enrollment, and you set the tool to "Limited-Access Users", that sets the feature-based enrollment partition a particular way... but which cohorted content you see will be uncertain.
