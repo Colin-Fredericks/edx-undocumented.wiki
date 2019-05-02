@@ -6,21 +6,17 @@ Remember that this is NOT for documenting edX. EdX already has good documentatio
 
 If you have examples to contribute that take advantage of the features described here, especially if they take more than a line or two of code to implement, we encourage you to [upload them to the repo](https://github.com/Colin-Fredericks/edx-undocumented).
 
+## Hidden functionality
+* [[Video controls|Video-Controls]]
+* [[Getting the User ID|User-ID]]
+* [[Matrices via SymbolicInput|Symbolic-Input-Problems]]
+
 ## You Can't Do That In Studio
 * [[Conditional Tags|Conditional-Blocks]]
 * [[Hiding and Showing Content|Hide-and-Show]]
 
-## Maybe Not the Best Ideas
-* [[Switching from Self-Paced to Instructor-Paced and vice versa|Pacing-Change]]
-
-## Special Problem Types
-* [[Matrices via SymbolicInput|Symbolic-Input-Problems]]
-
-## DOM Elements
-* [[Video controls|Video-Controls]]
-
-## Special Text
-* [[User ID|User-ID]]
+## Build, test, run
+* [[The Masquerade Tool|Masquerade-Tool]]
 
 ## Javascript on the page
 * [[What's available?|Available-Javascript]]
@@ -31,3 +27,7 @@ If you have examples to contribute that take advantage of the features described
 * [[What's available?|Available-Python]]
 * [[The Hint Function|Hint-Function]]
 * [[Python Libraries|Python-Libraries]]
+
+## Maybe Not the Best Ideas
+* [[Switching from Self-Paced to Instructor-Paced and vice versa|Pacing-Change]]
+
