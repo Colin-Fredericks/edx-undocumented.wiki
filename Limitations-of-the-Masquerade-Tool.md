@@ -7,4 +7,4 @@ The Masquerade Tool works properly in the following use cases:
 
 The Masquerade Tool becomes unreliable when you have ***more than one type of partition.***
 
-Part of this is because it is not known what the default is for one partition type when you're adjusting another. For instance, if your course has cohorts, A/B testing, and feature-based enrollment, and you set the tool to "Limited-Access Users", that sets the feature-based enrollment partition a particular way... but which cohorted content you see will be uncertain.
+Part of this is because it is not known what the default is for one partition type when you're viewing things for another. For instance, if your course has cohorts, A/B testing, and feature-based enrollment, and you set the Masquerade Tool to "Limited-Access Users", that sets your view to align with the feature-based enrollment partition. However, which cohorted content you see is unspecified.
