@@ -1,6 +1,6 @@
 EdX enabled course-wide javascript and css files sometime in mid-2022. You can find it under Advanced Settings. The format is a python list:
 
-```
+```python
 [
   "example.js",
   "https://www.example.com/main.js",
@@ -10,8 +10,9 @@ EdX enabled course-wide javascript and css files sometime in mid-2022. You can f
 
 The css setting is done the same way.
 
-In the XML, the values are set on the <course> tag in the course/whatever.xml file. They look like this:
-```
+In the XML, the values are set on attributes for the <course> tag in the course/whatever.xml file. They look like this:
+
+```html
 course_wide_css="[&quot;example.js&quot;, &quot;https://www.example.com/main.css&quot;]" 
 course_wide_js="[&quot;etc.js&quot;]"
 ```
