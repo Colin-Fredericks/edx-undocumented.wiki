@@ -10,6 +10,7 @@ If you have examples to contribute that take advantage of the features described
 * [[Video controls|Video-Controls]]
 * [[Getting the User ID|User-ID]]
 * [[Matrices via SymbolicInput|Symbolic-Input-Problems]]
+* [[Course-Wide JS and CSS|Course-Wide-JS]]
 
 ## You Can't Do That In Studio
 * [[Conditional Tags|Conditional-Blocks]]
