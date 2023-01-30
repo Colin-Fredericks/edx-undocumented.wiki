@@ -14,9 +14,9 @@ In the XML, the values are set on attributes for the <course> tag in the course/
 
 ```html
 <course
-other_attributes="whatever"
-course_wide_css="[&quot;example.js&quot;, &quot;https://www.example.com/main.css&quot;]" 
-course_wide_js="[&quot;etc.js&quot;]"
+ other_attributes="whatever"
+ course_wide_css="[&quot;example.js&quot;, &quot;https://www.example.com/main.css&quot;]" 
+ course_wide_js="[&quot;etc.js&quot;]"
 >
 ```
 
